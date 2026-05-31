@@ -8,13 +8,13 @@
 ---
 
 ## Plan Agent (P01)
-model: sonnet
+model: deepseek-v4-pro
 
 ## Dev Agent (D01-Dnn)
-model: sonnet
+model: deepseek-v4-pro
 
 ## Test Agent (T01-Tnn)
-model: haiku
+model: deepseek-v4-flash
 
 ## Integration Test Agent (I01)
-model: sonnet
+model: deepseek-v4-pro

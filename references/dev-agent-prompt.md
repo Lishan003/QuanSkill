@@ -29,7 +29,7 @@
 ## 要求
 
 1. 读取任务文档（{task_doc_path}），理解实现要求和验收标准
-2. 使用 superpowers:subagent-driven-development skill 完成开发
+2. 使用 superpowers:test-driven-development skill 完成开发
 3. 在 .quan/dev/task-{NNN}/changes.md 记录变更说明：
    - 详细记录每次修改的内容和原因
    - 格式：## yyyymmdd-hhmm | {{操作描述}}
@@ -42,6 +42,7 @@
 完成后，你必须在返回消息的开头使用以下格式（这是主Agent解析的依据）：
 
 [Dev-{ID}] IMPLEMENTED: {task_id}
+使用技能: superpowers:test-driven-development
 新建文件:
   - {{新建的文件路径1}}
   - {{新建的文件路径2}}
@@ -57,6 +58,7 @@
 
 若遇到无法解决的错误，返回：
 [Dev-{ID}] ERROR: {task_id}
+使用技能: superpowers:test-driven-development
 错误: {{具体错误描述}}
 ```
 ```
@@ -89,6 +91,7 @@
 
 与初始开发相同：
 [Dev-{ID}] IMPLEMENTED: {task_id}
+使用技能: superpowers:test-driven-development
 新建文件:
   - {{新建的文件路径}}
 修改文件:

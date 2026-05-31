@@ -64,11 +64,13 @@
 
 PASS时：
 [Test-{ID}] TEST_COMPLETE: {task_id}
+使用技能: 无
 判定: PASS
 测试报告: .quan/test/task-{NNN}-test-report-attempt-{attempt_N}.md
 
 FAIL时：
 [Test-{ID}] TEST_COMPLETE: {task_id}
+使用技能: 无
 判定: FAIL
 测试报告: .quan/test/task-{NNN}-test-report-attempt-{attempt_N}.md
 失败项: {{失败项数}}/{{总测试项数}}

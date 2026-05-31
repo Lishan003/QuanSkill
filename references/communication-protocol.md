@@ -12,6 +12,7 @@
 
 ```
 [Plan-P01] PLAN_READY
+使用技能: planning-with-files:plan-zh
 计划文档: .quan/plans/20260530-1430-plan.md
 任务数: 3
 任务列表:
@@ -31,6 +32,7 @@
 
 ```
 [Dev-D01] IMPLEMENTED: task-001
+使用技能: superpowers:test-driven-development
 新建文件:
   - src/graph_module.py
 修改文件:
@@ -49,6 +51,7 @@
 PASS 情况：
 ```
 [Test-T01] TEST_COMPLETE: task-001
+使用技能: 无
 判定: PASS
 测试报告: .quan/test/task-001-test-report-attempt-1.md
 ```
@@ -56,6 +59,7 @@ PASS 情况：
 FAIL 情况：
 ```
 [Test-T01] TEST_COMPLETE: task-001
+使用技能: 无
 判定: FAIL
 测试报告: .quan/test/task-001-test-report-attempt-1.md
 失败项: 3/5
@@ -70,6 +74,7 @@ FAIL 情况：
 
 ```
 [Test-I01] TEST_COMPLETE: task-integration
+使用技能: 无
 判定: PASS
 测试报告: .quan/test/integration-test-report.md
 ```
@@ -113,6 +118,14 @@ FAIL 情况：
   3: 状态码 (PLAN_READY/IMPLEMENTED/TEST_COMPLETE/ERROR)
   4: 附加信息 (任务ID等)
 ```
+
+### 提取使用技能
+
+```
+正则：使用技能[：:]\s*(.+)
+```
+
+提取子 Agent 实际调用的技能名称（如 `planning-with-files:plan-zh`、`superpowers:test-driven-development`、`无`）。
 
 ### 提取计划信息
 

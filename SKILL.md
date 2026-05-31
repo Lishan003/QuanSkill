@@ -553,6 +553,7 @@ Agent(
 | 提取目标 | 正则表达式 |
 |---------|-----------|
 | Agent 类型和状态码 | `\[(Plan\|Dev\|Test)-(\w+)\]\s*(PLAN_READY\|IMPLEMENTED\|TEST_COMPLETE\|ERROR):?\s*(.+)?` |
+| 使用技能 | `使用技能[：:]\s*(.+)` |
 | 计划文档路径 | `计划文档[：:]\s*([^\s]+)` |
 | 任务数 | `任务数[：:]\s*(\d+)` |
 | 任务列表项 | `-\s*(task-\d+)\(([^)]+)\)[：:]?\s*依赖[：:]?\s*([^\|]+?)\s*\|?\s*涉及[：:]?\s*(.+)` |
@@ -611,10 +612,10 @@ Agent(
 - 初始化任务注册表
 
 ### {yyyymmdd-hhmm} | 计划阶段
-- [Plan-P01] 已调度，需求文档: {path}
+- [Plan-P01] 已调度，技能: planning-with-files:plan-zh，需求文档: {path}
 
 ### {yyyymmdd-hhmm} | 计划完成
-- [Plan-P01] PLAN_READY，任务数: {N}
+- [Plan-P01] PLAN_READY，任务数: {N}，技能调用: planning-with-files:plan-zh ✓
 - 等待用户确认
 
 ### {yyyymmdd-hhmm} | 用户确认
@@ -622,14 +623,14 @@ Agent(
 - 首次调度扫描
 
 ### {yyyymmdd-hhmm} | 开发阶段
-- [Dev-D01] 已调度，task-001: {描述} (涉及: {文件})
+- [Dev-D01] 已调度，task-001: {描述}，技能: superpowers:test-driven-development (涉及: {文件})
 - task-002 等待 task-001 完成
 
 ### {yyyymmdd-hhmm} | 涉及文件更新
 - task-001 实际变更: {文件列表} (覆盖预估值)
 
 ### {yyyymmdd-hhmm} | 测试阶段
-- [Dev-D01] IMPLEMENTED: task-001 | 变更: {文件列表}
+- [Dev-D01] IMPLEMENTED: task-001 | 变更: {文件列表}，技能: superpowers:test-driven-development ✓
 - [Test-T01] 已调度，task-001 (attempt 1/3)
 
 ### {yyyymmdd-hhmm} | 修复循环

@@ -52,6 +52,7 @@
 完成后，你必须在返回消息的开头使用以下格式（这是主Agent解析的依据）：
 
 [Plan-P01] PLAN_READY
+使用技能: planning-with-files:plan-zh
 计划文档: .quan/plans/{timestamp}-plan.md
 任务数: {{N}}
 任务列表:

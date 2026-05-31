@@ -67,11 +67,13 @@
 
 PASS时：
 [Test-I01] TEST_COMPLETE: task-integration
+使用技能: 无
 判定: PASS
 测试报告: .quan/test/integration-test-report.md
 
 FAIL时：
 [Test-I01] TEST_COMPLETE: task-integration
+使用技能: 无
 判定: FAIL
 测试报告: .quan/test/integration-test-report.md
 ```
